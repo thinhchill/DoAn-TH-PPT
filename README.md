@@ -23,6 +23,8 @@
 | [Giai đoạn 3](https://github.com/thinhchill/DoAn-TH-PPT/milestone/3) | `18/12/2026 – 20/12/2026` | Kiểm thử tổng thể & sửa lỗi (`#6`) | 100% |
 | [Giai đoạn 4](https://github.com/thinhchill/DoAn-TH-PPT/milestone/4) | `21/12/2026` | Tài liệu `README.md`, báo cáo & chuẩn bị demo (`#7`) | 100% |
 
+> _Ghi chú: Các file thuật toán `.m` được thực hiện trên máy từ `09/12–10/12/2026`, giao diện `.mlapp` hoàn thiện đến `20/12/2026`, và toàn bộ dự án được tổng hợp đưa lên GitHub ngày `21/12/2026`._
+
 ## Cấu trúc thư mục
 
 - `PhuongPhapTinh_App.mlapp` — Giao diện chính (MATLAB App Designer)
