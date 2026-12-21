@@ -61,4 +61,4 @@
 - **Luôn Pull / cập nhật code mới nhất** trước khi sửa.
 - **Tránh 2 người cùng sửa file `PhuongPhapTinh_App.mlapp` một lúc** vì file `.mlapp` khó gộp (merge) tự động trên GitHub. Nên tách phần logic thuật toán ra các file `.m` riêng và báo trước trên nhóm khi ai đó chỉnh giao diện `.mlapp`.
 - **Thống nhất phiên bản MATLAB** trong nhóm (ghi rõ phiên bản nếu dùng thêm Toolbox):
-  - Phiên bản MATLAB đang dùng: _(điền vào đây, ví dụ: R2024a)_
+  - Phiên bản MATLAB đang dùng: _R2026a_
