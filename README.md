@@ -1,63 +1,29 @@
-# Đồ án Thực hành Phương pháp tính (MATLAB)
+# Thực hành Phương pháp tính — MATLAB App Designer
 
-Ứng dụng MATLAB hỗ trợ tính toán các bài toán cơ bản trong môn **Phương pháp tính**, gồm giao diện **App Designer** (`PhuongPhapTinh_App.mlapp`) và các hàm thuật toán `.m`.
+Ứng dụng giải các bài toán Phương pháp tính (`DoAnPPT_Lab_App.mlapp`, chạy trên MATLAB R2026a) gồm 6 tab giao diện và 20 file hàm `.m` độc lập.
 
-## Thành viên nhóm & Phân công
+## Thành viên nhóm (25% / thành viên)
 
-| STT | Họ và tên | MSSV | GitHub | Phần phụ trách (GĐ1) |
-| :-: | :--- | :---: | :--- | :--- |
-| 1 | **Quách Gia Thịnh** | `24207105` | [@thinhchill](https://github.com/thinhchill) | Hồi quy (`hq_tuyentinh.m`, `hq_mu.m`, `hq_mu_e.m`, `hq_log.m`) |
-| 2 | **Trần Duy Thanh** | `24207040` | [@thanhtran1106zzz-tech](https://github.com/thanhtran1106zzz-tech) | Giải PT & Nội suy (`chia_doi.m`, `lap_don.m`, `newton_pt.m`, `noisuy_lagrange.m`, `noisuy_newton.m`) |
-| 3 | **Đào Huy Hoàng** | `24207093` | [@daohuyhoang46](https://github.com/daohuyhoang46) | Đạo hàm số (`dh_tien.m`, `dh_lui.m`, `dh_trungtam.m`) |
-| 4 | **Nguyễn Trung Hiếu** | `24207092` | [@trunghieu2911hcm-ui](https://github.com/trunghieu2911hcm-ui) | Tích phân số & rà soát `.mlapp` (`hinh_thang.m`, `simpson13.m`, `simpson38.m`, `PhuongPhapTinh_App.mlapp`) |
+| STT | Họ và tên | MSSV | GitHub | Nhiệm vụ |
+| :-: | --- | :-: | --- | --- |
+| 1 | Trần Duy Thanh | 24207040 | `@thanhtran1106zzz-tech` | Giải PT & Nội suy |
+| 2 | Nguyễn Trung Hiếu | 24207092 | `@trunghieu2911hcm-ui` | Tích phân số & Giao diện |
+| 3 | Quách Gia Thịnh | 24207105 | `@thinhchill` | Hồi quy & Quản lý GitHub |
+| 4 | Đào Huy Hoàng | 24207093 | `@daohuyhoang46` | Đạo hàm số & Báo cáo |
 
-## Tiến độ thực hiện
+## Cấu trúc 20 file hàm `.m`
+- **Giải phương trình:** `chiadoi.m`, `lap.m`, `tieptuyen.m`
+- **Nội suy:** `dividedDifference.m`, `NewtonForm.m`, `newtonInterpolation.m`, `lagrange.m`, `dathuc_noidung.m`
+- **Hồi quy:** `my_Regress.m` (trả về `[a1, a0, r2]`, hiển thị hệ số `R²`), `hoiquy_hammu.m`, `hoiquy_mue.m`, `hoiquy_log.m`
+- **Đạo hàm số:** `daoham_tien.m`, `daoham_lui.m`, `daoham_trungtam.m` (sai số `O(h)` và `O(h²)`)
+- **Tích phân số:** `Tichphanhinhthang.m`, `Tichphanhinhthang_XY.m`, `TichphanSimpson.m` (quy ước `N` ứng với `2N` đoạn chia), `TichphanSimpson_XY.m`, `TichphanSimpson38.m`
 
-- **Bảng tiến độ Kanban:** [Tiến độ DoAn TH PPT](https://github.com/users/thinhchill/projects/1/views/1) *(7/7 Done)*
-- **Chi tiết các mốc:** [Milestones (Closed)](https://github.com/thinhchill/DoAn-TH-PPT/milestones?state=closed)
+## Tiến độ thực hiện (khớp Milestones trên GitHub)
+- **GĐ1 (09/12–10/12/2026):** Xây dựng & kiểm tra 20 file thuật toán `.m` (Issues `#1–#4`).
+- **GĐ2 (11/12–17/12/2026):** Thiết kế & tích hợp giao diện `DoAnPPT_Lab_App.mlapp` (Issue `#5`).
+- **GĐ3 (18/12–20/12/2026):** Kiểm thử tổng thể 18 bộ test & chụp 20 ảnh kết quả (Issue `#6`).
+- **GĐ4 (21/12–23/12/2026):** Hoàn thiện `README.md`, báo cáo Word/PDF 21 trang & đồng bộ kho GitHub ngày `23/12/2026` (Issue `#7`).
 
-| Giai đoạn | Thời gian | Nội dung | Trạng thái |
-| :--- | :---: | :--- | :---: |
-| [Giai đoạn 1](https://github.com/thinhchill/DoAn-TH-PPT/milestone/1) | `09/12/2026 – 10/12/2026` | Kiểm tra & chuẩn hóa 15 file `.m` và rà soát `.mlapp` (`#1`–`#4`) | 100% |
-| [Giai đoạn 2](https://github.com/thinhchill/DoAn-TH-PPT/milestone/2) | `11/12/2026 – 17/12/2026` | Ghép & hoàn thiện giao diện `PhuongPhapTinh_App.mlapp` (`#5`) | 100% |
-| [Giai đoạn 3](https://github.com/thinhchill/DoAn-TH-PPT/milestone/3) | `18/12/2026 – 20/12/2026` | Kiểm thử tổng thể & sửa lỗi (`#6`) | 100% |
-| [Giai đoạn 4](https://github.com/thinhchill/DoAn-TH-PPT/milestone/4) | `21/12/2026` | Tài liệu `README.md`, báo cáo & chuẩn bị demo (`#7`) | 100% |
-
-> _Ghi chú: Các file thuật toán `.m` được thực hiện trên máy từ `09/12–10/12/2026`, giao diện `.mlapp` hoàn thiện đến `20/12/2026`, và toàn bộ dự án được tổng hợp đưa lên GitHub ngày `21/12/2026`._
-
-## Cấu trúc thư mục
-
-- `PhuongPhapTinh_App.mlapp` — Giao diện chính (MATLAB App Designer)
-  - **Giải phương trình phi tuyến**
-    - `chia_doi.m` — Phương pháp chia đôi
-    - `lap_don.m` — Phương pháp lặp đơn
-    - `newton_pt.m` — Phương pháp Newton (tiếp tuyến)
-  - **Nội suy đa thức**
-    - `noisuy_lagrange.m` — Nội suy Lagrange
-    - `noisuy_newton.m` — Nội suy Newton
-  - **Hồi quy (bình phương tối thiểu)**
-    - `hq_tuyentinh.m` — Hồi quy tuyến tính (`y = a + b*x`)
-    - `hq_mu.m` — Hồi quy mũ (`y = a*b^x`)
-    - `hq_mu_e.m` — Hồi quy mũ cơ số e (`y = a*e^(b*x)`)
-    - `hq_log.m` — Hồi quy logarit (`y = a + b*ln(x)`)
-  - **Đạo hàm số**
-    - `dh_tien.m` — Sai phân tiến
-    - `dh_lui.m` — Sai phân lùi
-    - `dh_trungtam.m` — Sai phân trung tâm
-  - **Tích phân số**
-    - `hinh_thang.m` — Công thức hình thang
-    - `simpson13.m` — Công thức Simpson 1/3
-    - `simpson38.m` — Công thức Simpson 3/8
-
-## Cách chạy
-
-1. Mở MATLAB và trỏ **Current Folder** vào thư mục dự án này.
-2. Nhấn đúp mở `PhuongPhapTinh_App.mlapp` rồi bấm **Run** để chạy giao diện.
-3. Hoặc gọi trực tiếp từng hàm thuật toán trong Command Window / script riêng.
-
-## Quy ước làm việc nhóm
-
-- **Luôn Pull / cập nhật code mới nhất** trước khi sửa.
-- **Tránh 2 người cùng sửa file `PhuongPhapTinh_App.mlapp` một lúc** vì file `.mlapp` khó gộp (merge) tự động trên GitHub. Nên tách phần logic thuật toán ra các file `.m` riêng và báo trước trên nhóm khi ai đó chỉnh giao diện `.mlapp`.
-- **Thống nhất phiên bản MATLAB** trong nhóm (ghi rõ phiên bản nếu dùng thêm Toolbox):
-  - Phiên bản MATLAB đang dùng: _R2026a_
+## Cách chạy ứng dụng
+1. Mở MATLAB R2026a và đặt **Current Folder** tại thư mục chứa mã nguồn.
+2. Gõ `DoAnPPT_Lab_App` để khởi chạy ứng dụng.
